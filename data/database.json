@@ -1,0 +1,32 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Alex",
+            "email": "alex@devteam.io"
+        },
+        {
+            "id": 2,
+            "name": "Sam",
+            "email": "sam@devteam.io"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "CLI Tool",
+            "description": "Build a multi-user command-line project tracker",
+            "due_date": "2026-12-31",
+            "owner_name": "Alex"
+        }
+    ],
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Implement add-task",
+            "project_title": "CLI Tool",
+            "assigned_to": "Sam",
+            "status": "Pending"
+        }
+    ]
+}
